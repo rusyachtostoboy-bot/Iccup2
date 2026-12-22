@@ -1,0 +1,10 @@
+{
+  "name": "iccup-web-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Современный веб-интерфейс ICCup (DotA 1) с серверными функциями Vercel для чтения публичной статистики iccup.com",
+  "type": "module",
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
